@@ -100,7 +100,7 @@
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-E03A2E?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Zeroyogurt)
 [![MyAnimeList](https://img.shields.io/badge/MyAnimeList-2E51A2?style=for-the-badge&logo=myanimelist&logoColor=white)](https://myanimelist.net/profile/Zeroyogurt)
 
-[![Discord Widget](https://discord.c99.nl/widget/theme-2/1083412512806019176.png)](https://discordid.netlify.app/?id=1083412512806019176)
+[![Discord Profile](https://statusbanner.com/banner/cyber-neon/1083412512806019176.svg?animatedAvatar=1&showUsername=1)](https://discordid.netlify.app/?id=1083412512806019176)
 
 </div>
 
