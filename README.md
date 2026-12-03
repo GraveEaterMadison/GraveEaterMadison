@@ -34,9 +34,9 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GraveEaterMadison&theme=dracula" height="160" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GraveEaterMadison&theme=dracula" height="160" />
 
-<img width="100%" src="https://streak-stats.demolab.com/?user=GraveEaterMadison&theme=dracula&hide_border=true&background=07070f&stroke=8250ff&ring=8250ff&fire=ff2d78&currStreakLabel=00f5ff&sideLabels=a0a0c8&dates=a0a0c8" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=GraveEaterMadison&bg_color=07070f&color=8250ff&line=00f5ff&point=ff2d78&area=true&hide_border=true" />
+
+
 
 <img width="100%" src="https://github-profile-trophy.vercel.app/?username=GraveEaterMadison&theme=dracula&no-frame=true&margin-w=8&row=1" />
 
