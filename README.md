@@ -35,11 +35,6 @@
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=GraveEaterMadison&theme=dracula" height="160" />
 
 
-
-
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=GraveEaterMadison&theme=dracula&no-frame=true&margin-w=8&row=1" />
-
 </div>
 
 ---
