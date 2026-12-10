@@ -1,162 +1,212 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080b18,35:5426a8,70:0b9fa8,100:080b18&height=230&section=header&text=Z%20E%20R%20O&fontSize=92&fontColor=ffffff&fontAlignY=38&desc=OPEN%20SOURCE%20%E2%80%A2%20LINUX%20%E2%80%A2%20MEDIA%20SYSTEMS%20%E2%80%A2%20AUTOMATION&descAlignY=61&descSize=15&descColor=c9d5ff&animation=fadeIn&fontFamily=Orbitron" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=280&text=Z%20E%20R%20O&fontSize=92&color=0:080b18,25:19133d,55:5426a8,80:087f8c,100:080b18&stroke=55e6d0&strokeWidth=1&fontColor=ffffff&animation=fadeIn&fontAlignY=48&desc=CURIOUS%20BY%20DEFAULT%20%E2%80%A2%20CUSTOMIZE%20EVERYTHING&descSize=15&descAlignY=68&descColor=c9d5ff" width="100%" alt="Zero — curious by default, customize everything"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=55E6D0&center=true&vCenter=true&width=760&height=70&lines=building+tools%2C+not+just+tabs;Linux+%7C+Rust+%7C+Python+%7C+Kotlin;media+automation+%2B+open-source+experiments;curiosity+is+the+best+dependency)](https://github.com/GraveEaterMadison)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=850&color=55E6D0&center=true&vCenter=true&width=850&height=55&lines=Linux+is+home.+The+terminal+is+the+workshop.;Building+small+tools+for+very+specific+problems.;Media+systems+%E2%80%A2+Automation+%E2%80%A2+Open+source;Anime%2C+music%2C+science+%26+late-night+curiosity." alt="A few things about this profile"/>
 
-[![GitHub followers](https://img.shields.io/github/followers/GraveEaterMadison?style=for-the-badge&logo=github&label=Followers&color=20283f)](https://github.com/GraveEaterMadison?tab=followers)
-![Profile views](https://komarev.com/ghpvc/?username=GraveEaterMadison&style=for-the-badge&color=5426a8&label=PROFILE+VIEWS)
-![Open source](https://img.shields.io/badge/focus-open%20source-55e6d0?style=for-the-badge)
-![Environment](https://img.shields.io/badge/environment-Linux-20283f?style=for-the-badge&logo=linux&logoColor=white)
+<br/>
+
+<a href="https://github.com/GraveEaterMadison?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-17152b?style=for-the-badge&logo=github&logoColor=55e6d0"/></a>
+&nbsp;
+<a href="https://github.com/GraveEaterMadison?tab=stars"><img src="https://img.shields.io/badge/COLLECTION-STARRED_PROJECTS-17152b?style=for-the-badge&logo=github&logoColor=bb9cff"/></a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=GraveEaterMadison&style=for-the-badge&color=5426a8&label=VISITORS"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/OPEN_SOURCE-55E6D0?style=flat-square&labelColor=11111f"/>
+<img src="https://img.shields.io/badge/LINUX_FIRST-9B8CFF?style=flat-square&labelColor=11111f"/>
+<img src="https://img.shields.io/badge/ALWAYS_EXPLORING-FF8FBD?style=flat-square&labelColor=11111f"/>
 
 </div>
 
 ---
 
-## $ whoami
+<div align="center">
 
-> **Handle:** Zero / Zeroyogurt  
-> **Interests:** open source, Linux, media tooling, automation  
-> **Building:** desktop utilities, trackers, bots, extensions  
-> **Philosophy:** make useful things; keep learning
+### ✦ &nbsp; A LITTLE ABOUT THIS CORNER OF THE INTERNET &nbsp; ✦
 
-I like exploring the space where **open-source software, Linux desktops, media applications, and automation** meet. Most of my work is hands-on: understanding an existing system, extending it, connecting APIs, improving workflows, and making tools feel more native and polished.
-
-My repositories range from small experiments to larger application forks and utilities. I care about practical features, thoughtful UX, local-first workflows, and software that gives people more control over their setup.
-
-## $ focus --now
-
-- 🧩 **Application customization** — extending media players, clients, and open-source projects.
-- 🐧 **Linux desktop** — desktop integration, MPRIS, D-Bus, system services, and workflow tooling.
-- 🎧 **Media ecosystems** — playback, metadata, scrobbling, libraries, and cross-service integrations.
-- 🤖 **Automation & bots** — API-driven Discord/Telegram tools and useful background tasks.
-- 🛠️ **Developer tooling** — browser userscripts, extensions, scraping, and small utilities.
-
-## $ ls ./featured-work
-
-A selection of projects and active experiments. Status notes are intentionally conservative: experimental work is labelled as such.
+</div>
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GraveEaterMadison/LiChord">LiChord</a></h3>
-      A multi-catalogue HTTP addon for BitChord, plus a separate Linux desktop presence companion.
-      <br/><br/>
-      <sub>Python · HTTP APIs · MPRIS · D-Bus · Discord IPC</sub>
-      <br/>
-      <img src="https://img.shields.io/badge/media-addon-5426a8?style=flat-square"/> <img src="https://img.shields.io/badge/desktop-integration-0b9fa8?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GraveEaterMadison/mdblist-player-scrobbler">MDBList Player Scrobbler</a></h3>
-      A native Rust Linux playback monitor for MPRIS players, with a durable SQLite event queue. Remote sync remains disabled pending a verified MDBList API contract.
-      <br/><br/>
-      <sub>Rust · MPRIS · D-Bus · SQLite · systemd</sub>
-      <br/>
-      <img src="https://img.shields.io/badge/status-alpha%20%2F%20experimental-d69e36?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GraveEaterMadison/youtube-series-tracker">YouTube Series Tracker</a></h3>
-      A local-first Firefox userscript for playlist-based series tracking, episode progress, continue-watching, History matching, and backup/restore.
-      <br/><br/>
-      <sub>JavaScript · Userscripts · Browser APIs · Local-first</sub>
-      <br/>
-      <img src="https://img.shields.io/badge/status-beta-0b9fa8?style=flat-square"/> <a href="https://github.com/GraveEaterMadison/youtube-series-tracker/actions/workflows/ci.yml"><img src="https://github.com/GraveEaterMadison/youtube-series-tracker/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GraveEaterMadison/BitChord-Desktop-Revived">BitChord Desktop Revived</a></h3>
-      A community-maintained desktop continuation focused on a refined music experience for Windows and Linux.
-      <br/><br/>
-      <sub>Kotlin · Compose · Desktop · Media</sub>
-      <br/>
-      <img src="https://img.shields.io/badge/desktop-Windows%20%7C%20Linux-20283f?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GraveEaterMadison/NuvioMobile">Nuvio Mobile</a></h3>
-      Work in a community media-app codebase built with Kotlin Multiplatform and Compose Multiplatform.
-      <br/><br/>
-      <sub>Kotlin · Kotlin Multiplatform · Compose Multiplatform</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GraveEaterMadison/Raspberry_pi_telegram_bot">Raspberry Pi Telegram Bot</a></h3>
-      A home-lab control and automation bot with system monitoring, file operations, GPIO tools, metrics, and extensible commands.
-      <br/><br/>
-      <sub>Python · Telegram Bot API · Raspberry Pi · SQLite</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GraveEaterMadison/Asteroid_graphs">Asteroid Graphs</a></h3>
-      Scripts for working with asteroid data and visualizing analysis results.
-      <br/><br/>
-      <sub>Python · Data processing · Visualization</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/GraveEaterMadison/anilist_data_fetching_discord_bot">AniList Discord Bot</a></h3>
-      A Discord bot that retrieves AniList user details, anime/manga statistics, and favourites through GraphQL.
-      <br/><br/>
-      <sub>Python · discord.py · GraphQL · REST APIs</sub>
-    </td>
-  </tr>
+<tr>
+<td width="58%" valign="top">
+
+### hello, internet.
+
+Call me **Zero** — also known around the internet as **Zeroyogurt**.
+
+I'm a digital tinkerer drawn to the intersection of software, media, and customization. I enjoy taking an everyday workflow, figuring out what could be better, and building the missing piece.
+
+Some days that means a Linux utility. Other days it's a media tracker, a Discord integration, a browser experiment, or an oddly specific automation.
+
+I like software that feels personal: configurable, thoughtfully designed, useful, and respectful of the person using it.
+
+</td>
+<td width="42%" valign="top">
+
+<div align="center">
+
+<img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="100%" alt="Abstract neon digital animation"/>
+
+**CURRENT VIBE**
+
+<code>curious</code> · <code>independent</code> · <code>experimental</code>
+
+*Explore. Tinker. Refine. Repeat.*
+
+</div>
+</td>
+</tr>
 </table>
 
-<details>
-<summary><b>More repositories & experiments</b></summary>
-<br/>
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:55e6d0,50:8b5cf6,100:ff8fbd&section=header" width="100%" alt=""/>
+</div>
 
-- [Stremio Discord Rich Presence](https://github.com/GraveEaterMadison/StremioDiscordRichPresence) — desktop presence integration.
-- [ShadowProxy](https://github.com/GraveEaterMadison/ShadowProxy) — Tor proxy setup and rotation experiment.
-- [Extension Source Builder](https://github.com/GraveEaterMadison/Extension-Source-Builder) — extension-source tooling.
-- [Nuvio Streams Addon](https://github.com/GraveEaterMadison/NuvioStreamsAddon) — media addon work.
-- [end4 dotfiles](https://github.com/GraveEaterMadison/end4-dotsfiles) — Linux desktop configuration.
-- [AniYomi Extension Builder](https://github.com/GraveEaterMadison/aniyomi-extension-builder) — extension build tooling.
-- [Gemini Violentmonkey Script](https://github.com/GraveEaterMadison/Gemini-Violentmonkey-script) — browser userscript experiments.
+## ◈ The things I gravitate towards
 
-[Browse all public repositories →](https://github.com/GraveEaterMadison?tab=repositories)
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/linux.png" width="54" alt="Linux"/>
+<br/><b>Linux & Desktop</b>
+<br/><sub>Hyprland · customization · system integration</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/headphones.png" width="54" alt="Audio"/>
+<br/><b>Music & Media</b>
+<br/><sub>Players · metadata · libraries · scrobbling</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/robot-2.png" width="54" alt="Automation"/>
+<br/><b>Automation</b>
+<br/><sub>Bots · APIs · scripts · useful glue</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.icons8.com/fluency/96/telescope.png" width="54" alt="Science"/>
+<br/><b>Science & Space</b>
+<br/><sub>Physics · astronomy · data visualization</sub>
+</td>
+</tr>
+</table>
 
-</details>
+## ⌘ Selected things I've been building
 
-## $ stack --show
+<div align="center">
+<sub>A hand-picked shelf of projects — focused on what they do, not contribution counts.</sub>
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GraveEaterMadison/LiChord">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=GraveEaterMadison&repo=LiChord&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="LiChord repository card"/>
+</a>
+
+**LiChord**  
+A multi-catalogue music addon with YouTube Music, YouTube and SoundCloud search, stream resolution, and a separate Linux presence companion with configurable Discord listening activity.
+
+<code>Python</code> <code>MPRIS</code> <code>D-Bus</code> <code>Discord IPC</code>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GraveEaterMadison/mdblist-player-scrobbler">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=GraveEaterMadison&repo=mdblist-player-scrobbler&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="MDBList Player Scrobbler repository card"/>
+</a>
+
+**MDBList Player Scrobbler**  
+A native Linux playback monitor built around MPRIS, Rust and a durable local SQLite queue. Remote sync is deliberately held back until the service API is verified.
+
+<code>Rust</code> <code>SQLite</code> <code>MPRIS</code> <code>systemd</code>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GraveEaterMadison/youtube-series-tracker">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=GraveEaterMadison&repo=youtube-series-tracker&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="YouTube Series Tracker repository card"/>
+</a>
+
+**YouTube Series Tracker**  
+A local-first browser companion for turning YouTube playlists into a series library, with episode progress, continue-watching, history matching, and backup/restore.
+
+<code>JavaScript</code> <code>Userscripts</code> <code>Browser APIs</code>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GraveEaterMadison/Raspberry_pi_telegram_bot">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=GraveEaterMadison&repo=Raspberry_pi_telegram_bot&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="Raspberry Pi Telegram Bot repository card"/>
+</a>
+
+**Raspberry Pi Telegram Bot**  
+A home-lab companion for remote system monitoring, GPIO control, file management, network utilities, alerts, and extensible automation.
+
+<code>Python</code> <code>Raspberry Pi</code> <code>Telegram API</code>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GraveEaterMadison/anilist_data_fetching_discord_bot">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=GraveEaterMadison&repo=anilist_data_fetching_discord_bot&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="AniList Discord Bot repository card"/>
+</a>
+
+**AniList Discord Bot**  
+A GraphQL-powered Discord bot for anime and manga statistics, favourites, and profile lookups.
+
+<code>Python</code> <code>GraphQL</code> <code>Discord</code>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/GraveEaterMadison/Asteroid_graphs">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=GraveEaterMadison&repo=Asteroid_graphs&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="Asteroid Graphs repository card"/>
+</a>
+
+**Asteroid Graphs**  
+Small data-processing and visualization experiments around asteroid datasets.
+
+<code>Python</code> <code>NASA APIs</code> <code>Visualization</code>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<a href="https://github.com/GraveEaterMadison?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-%E2%86%97-17152b?style=for-the-badge&logo=github&logoColor=55e6d0"/></a>
+</div>
+
+## ⟡ My digital toolbox
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,python,kotlin,java,js,ts,bash,linux,git,docker,sqlite,html,css&perline=7" />
+<img src="https://skillicons.dev/icons?i=linux,arch,bash,python,rust,kotlin,java,js,ts,html,css,git,docker,sqlite&perline=7" alt="Technology icons"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/EDITOR-NEOVIM%20%2F%20CODE-8b5cf6?style=flat-square&labelColor=11111f"/>
+<img src="https://img.shields.io/badge/DESKTOP-HYPRLAND-55e6d0?style=flat-square&labelColor=11111f"/>
+<img src="https://img.shields.io/badge/WORKFLOW-TERMINAL%20FIRST-ff8fbd?style=flat-square&labelColor=11111f"/>
+
+<sub>A snapshot of tools and technologies that appear across my projects and experiments — not a proficiency ranking.</sub>
 
 </div>
 
-**Areas I work with:** native and cross-platform applications · browser userscripts · HTTP/GraphQL APIs · Discord and Telegram integrations · SQLite-backed local storage · Linux desktop integration · media metadata and playback workflows.
+## ◉ Beyond the code
 
-<sub>Icons represent technologies used across projects and experiments, not a claim of equal proficiency in every tool.</sub>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## $ git status --short
+### 🎧 Soundtrack
 
-<div align="center">
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GraveEaterMadison&theme=tokyonight" alt="GitHub profile contribution summary"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=GraveEaterMadison&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GraveEaterMadison&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Most used languages"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=GraveEaterMadison&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=GraveEaterMadison&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph"/>
-
-<img width="98%" src="https://github-profile-trophy.vercel.app/?username=GraveEaterMadison&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub profile trophies"/>
-
-</div>
-
-## $ ./tryhackme --profile
-
-<div align="center">
-
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/Zeroyogurt.png?update=1)](https://tryhackme.com/p/Zeroyogurt)
-
-</div>
-
-## $ cmus --now-playing
+Music is part of the workflow: focused listening, jazz, cinematic soundtracks, and whatever else fits the moment.
 
 <div align="center">
 
@@ -164,7 +214,12 @@ A selection of projects and active experiments. Status notes are intentionally c
 
 </div>
 
-## $ ani-cli --watching
+</td>
+<td width="50%" valign="top">
+
+### 🍥 Anime & manga
+
+A little anime, a little manga, a lot of lists. MyAnimeList is where the watch/read history lives.
 
 <div align="center">
 
@@ -172,50 +227,71 @@ A selection of projects and active experiments. Status notes are intentionally c
 
 </div>
 
-## $ cat fav_chars.txt
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌌 Science mode
+
+Physics, astronomy, mathematical ideas, and the joy of understanding how things work. Curiosity doesn't stop at the edge of a repository.
+
+</td>
+<td width="50%" valign="top">
+
+### 🕹️ The tinkering side
+
+Desktop customization, self-hosted services, home-lab experiments, open-source apps, and making everyday tech behave exactly how it should.
+
+</td>
+</tr>
+</table>
+
+## ✧ A few favourites
 
 <div align="center">
 
-![Rem](https://img.shields.io/badge/Rem-Re%3AZero-8250ff?style=flat-square&labelColor=07070f)
-![Frieren](https://img.shields.io/badge/Frieren-Beyond_Journey's_End-00f5ff?style=flat-square&labelColor=07070f)
-![Gojo](https://img.shields.io/badge/Gojo_Satoru-Jujutsu_Kaisen-ff2d78?style=flat-square&labelColor=07070f)
-![Levi](https://img.shields.io/badge/Levi-Attack_on_Titan-888888?style=flat-square&labelColor=07070f)
-![Killua](https://img.shields.io/badge/Killua-Hunter_x_Hunter-00d4c2?style=flat-square&labelColor=07070f)
-![ZeroTwo](https://img.shields.io/badge/Zero_Two-Darling_in_the_FranXX-ff2d78?style=flat-square&labelColor=07070f)
-![Violet](https://img.shields.io/badge/Violet_Evergarden-KyoAni-8250ff?style=flat-square&labelColor=07070f)
-![Zoro](https://img.shields.io/badge/Roronoa_Zoro-One_Piece-39d353?style=flat-square&labelColor=07070f)
+<img src="https://img.shields.io/badge/REM-Re%3AZero-ff8fbd?style=for-the-badge&labelColor=17152b"/>
+<img src="https://img.shields.io/badge/FRIEREN-Beyond%20Journey's%20End-9b8cff?style=for-the-badge&labelColor=17152b"/>
+<img src="https://img.shields.io/badge/GOJO-Jujutsu%20Kaisen-55e6d0?style=for-the-badge&labelColor=17152b"/>
+<img src="https://img.shields.io/badge/LEVI-Attack%20on%20Titan-c5c8d8?style=for-the-badge&labelColor=17152b"/>
+<img src="https://img.shields.io/badge/KILLUA-Hunter%20x%20Hunter-8bdeff?style=for-the-badge&labelColor=17152b"/>
+<img src="https://img.shields.io/badge/ZERO%20TWO-Darling%20in%20the%20FranXX-ff8fbd?style=for-the-badge&labelColor=17152b"/>
+<img src="https://img.shields.io/badge/VIOLET-Violet%20Evergarden-bda6ff?style=for-the-badge&labelColor=17152b"/>
+<img src="https://img.shields.io/badge/ZORO-One%20Piece-9be28b?style=for-the-badge&labelColor=17152b"/>
+
+</div>
+
+## ◌ Elsewhere on the internet
+
+<div align="center">
+
+<a href="https://open.spotify.com/user/314q3t55yibgfdceuqbdd3g26pyq"><img src="https://img.shields.io/badge/SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify"/></a>
+<a href="https://discordid.netlify.app/?id=1083412512806019176"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
+<a href="https://tryhackme.com/p/Zeroyogurt"><img src="https://img.shields.io/badge/TRYHACKME-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
+<a href="https://myanimelist.net/profile/Zeroyogurt"><img src="https://img.shields.io/badge/MYANIMELIST-2E51A2?style=for-the-badge&logo=myanimelist&logoColor=white" alt="MyAnimeList"/></a>
+
+<br/><br/>
+
+<a href="https://discordid.netlify.app/?id=1083412512806019176">
+<img src="https://statusbanner.com/banner/cyber-neon/1083412512806019176.svg?animatedAvatar=1&showUsername=1" width="90%" alt="Discord profile banner"/>
+</a>
+
+<br/>
+
+<a href="https://tryhackme.com/p/Zeroyogurt"><img src="https://tryhackme-badges.s3.amazonaws.com/Zeroyogurt.png?update=1" alt="TryHackMe profile badge"/></a>
 
 </div>
 
 ---
 
-## $ ssh connect@zero
-
 <div align="center">
 
-[![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/314q3t55yibgfdceuqbdd3g26pyq)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discordid.netlify.app/?id=1083412512806019176)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-E03A2E?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Zeroyogurt)
-[![MyAnimeList](https://img.shields.io/badge/MyAnimeList-2E51A2?style=for-the-badge&logo=myanimelist&logoColor=white)](https://myanimelist.net/profile/Zeroyogurt)
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:55e6d0,50:8b5cf6,100:ff8fbd&section=footer" width="100%" alt=""/>
 
-[![Discord Profile](https://statusbanner.com/banner/cyber-neon/1083412512806019176.svg?animatedAvatar=1&showUsername=1)](https://discordid.netlify.app/?id=1083412512806019176)
+### stay curious. keep making things.
+<sub>Not everything interesting needs to be a commit.</sub>
 
-</div>
-
-<details>
-<summary><b>README widgets & data notes</b></summary>
-
-- GitHub cards and graphs are generated by third-party services and may be cached, rate-limited, or temporarily unavailable.
-- Language cards reflect detected repository code, not a complete measure of skill.
-- Profile view counts are approximate.
-- No private repository names, private activity, personal contact details, or secrets are intentionally displayed here.
-
-</details>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080b18,35:5426a8,70:0b9fa8,100:080b18&height=130&section=footer&animation=fadeIn" />
-
-<sub> // ZERO · BUILDING IN PUBLIC · ONE COMMIT AT A TIME //</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=145&section=footer&color=0:080b18,35:19133d,70:5426a8,100:087f8c&animation=fadeIn" width="100%" alt=""/>
 
 </div>
