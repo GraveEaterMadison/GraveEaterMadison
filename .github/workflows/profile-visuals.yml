@@ -1,0 +1,35 @@
+name: Refresh profile visualizations
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-visuals.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-visualizations
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+      - name: Render self-hosted profile cards
+        uses: seijikohara/profile-cards-action@v1.17.7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: ${{ github.repository_owner }}
+          cards: overview,momentum,contributions,lifetime,composition,rhythm,cadence,languages
+          output-dir: assets/profile
+          themes: light,dark
+          palette: purple
+          commit: true
+          commit-message: "chore(profile): refresh visual cards [skip ci]"
