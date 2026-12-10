@@ -64,6 +64,20 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:55e6d0,50:8b5cf6,100:ff8fbd&section=header" width="100%" alt=""/>
 </div>
 
+## ⌁ GitHub activity & language map
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=GraveEaterMadison&bg_color=0d1117&color=55e6d0&line=8b5cf6&point=ff8fbd&area=true&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE" width="100%" alt="GitHub contribution activity graph"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GraveEaterMadison&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=55e6d0&text_color=c9d5ff" height="180" alt="Most-used languages chart"/>
+
+<sub>A visual snapshot of activity and language mix — no streak scoreboard or contribution-count leaderboard.</sub>
+
+</div>
+
+---
+
 ## ◈ The things I gravitate towards
 
 <table>
