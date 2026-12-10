@@ -64,15 +64,75 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:55e6d0,50:8b5cf6,100:ff8fbd&section=header" width="100%" alt=""/>
 </div>
 
-## ⌁ GitHub activity & language map
+## ⌁ The live data wall
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GraveEaterMadison&bg_color=0d1117&color=55e6d0&line=8b5cf6&point=ff8fbd&area=true&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE" width="100%" alt="GitHub contribution activity graph"/>
+<sub>Self-hosted SVG visualizations generated from GitHub's GraphQL data. Refreshed automatically by GitHub Actions.</sub>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GraveEaterMadison&layout=compact&langs_count=10&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=55e6d0&text_color=c9d5ff" height="180" alt="Most-used languages chart"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/overview.dark.svg" />
+  <img src="./assets/profile/overview.light.svg" width="100%" alt="GitHub profile overview" />
+</picture>
 
-<sub>A visual snapshot of activity and language mix — no streak scoreboard or contribution-count leaderboard.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/momentum.dark.svg" />
+  <img src="./assets/profile/momentum.light.svg" width="100%" alt="Contribution momentum over time" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/contributions.dark.svg" />
+  <img src="./assets/profile/contributions.light.svg" width="100%" alt="3D contribution calendar and activity streaks" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/lifetime.dark.svg" />
+  <img src="./assets/profile/lifetime.light.svg" width="100%" alt="Lifetime contribution history" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/composition.dark.svg" />
+  <img src="./assets/profile/composition.light.svg" width="100%" alt="Contribution type composition by year" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/rhythm.dark.svg" />
+  <img src="./assets/profile/rhythm.light.svg" width="100%" alt="Contribution rhythm by weekday and month" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/cadence.dark.svg" />
+  <img src="./assets/profile/cadence.light.svg" width="100%" alt="Commit cadence by weekday and hour" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/languages.dark.svg" />
+  <img src="./assets/profile/languages.light.svg" width="100%" alt="Programming language treemap" />
+</picture>
+
+<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/actions/workflows/profile-visuals.yml"><img src="https://img.shields.io/badge/REFRESH%20THE%20GRAPHS-RUN%20WORKFLOW-5426a8?style=for-the-badge&logo=githubactions&logoColor=white" alt="Refresh profile graphs"/></a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/GraveEaterMadison/GraveEaterMadison/output/github-snake-dark.svg" width="100%" alt="Animated snake moving through the GitHub contribution calendar"/>
+
+<sub>The snake animation is generated from the contribution calendar and refreshed daily.</sub>
+
+</div>
+
+---
+
+## 🎮 ZERO ARCADE — play a round
+
+<div align="center">
+
+<a href="https://graveeatermadison.github.io/GraveEaterMadison/game/">
+  <img src="https://raw.githubusercontent.com/GraveEaterMadison/GraveEaterMadison/main/game/preview.svg" width="100%" alt="Neon 2048 arcade game preview — click to play"/>
+</a>
+
+<a href="https://graveeatermadison.github.io/GraveEaterMadison/game/"><img src="https://img.shields.io/badge/▶%20PLAY%202048-LIVE%20ARCADE-55e6d0?style=for-the-badge&labelColor=17152b" alt="Play 2048"/></a>
+
+<sub>A playable neon 2048 puzzle. Keyboard, touch and swipe controls. Personal best saved in your browser. No ads, no tracking.</sub>
 
 </div>
 
