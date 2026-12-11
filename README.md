@@ -1,8 +1,8 @@
  <div align="center">
 
-<img src="./assets/visuals/hero.svg" width="100%" alt="Zero — curious by default, customize everything"/>
+<img src="./assets/visuals/hero.svg" width="100%" alt="Zero — Linux, media tools, physics, and personal projects"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=850&color=55E6D0&center=true&vCenter=true&width=850&height=55&lines=Linux+is+home.+The+terminal+is+the+workshop.;Building+small+tools+for+very+specific+problems.;Media+systems+%E2%80%A2+Automation+%E2%80%A2+Open+source;Anime%2C+music%2C+science+%26+late-night+curiosity." alt="A few things about this profile"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=850&color=55E6D0&center=true&vCenter=true&width=850&height=55&lines=Linux+is+home.+The+terminal+is+the+workshop.;Arch+Linux+%2B+Hyprland.;Small+tools+for+media%2C+automation%2C+and+daily+annoyances.;Physics%2C+astronomy%2C+music%2C+and+anime." alt="A few things about this profile"/>
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 <img src="https://img.shields.io/badge/OPEN_SOURCE-55E6D0?style=flat-square&labelColor=11111f"/>
 <img src="https://img.shields.io/badge/LINUX_FIRST-9B8CFF?style=flat-square&labelColor=11111f"/>
-<img src="https://img.shields.io/badge/ALWAYS_EXPLORING-FF8FBD?style=flat-square&labelColor=11111f"/>
+<img src="https://img.shields.io/badge/PERSONAL_PROJECTS-FF8FBD?style=flat-square&labelColor=11111f"/>
 
 </div>
 
@@ -24,7 +24,7 @@
 
 <div align="center">
 
-### ✦ &nbsp; A LITTLE ABOUT THIS CORNER OF THE INTERNET &nbsp; ✦
+### A LITTLE ABOUT THIS CORNER OF THE INTERNET
 
 </div>
 
@@ -36,11 +36,9 @@
 
 Call me **Zero** — also known around the internet as **Zeroyogurt**.
 
-I'm a digital tinkerer drawn to the intersection of software, media, and customization. I enjoy taking an everyday workflow, figuring out what could be better, and building the missing piece.
+I run Arch Linux with Hyprland and spend a fair amount of time changing the tools I use. Most of my projects start with a small annoyance: tracking a show, keeping music metadata in order, or getting two apps to share information.
 
-Some days that means a Linux utility. Other days it's a media tracker, a Discord integration, a browser experiment, or an oddly specific automation.
-
-I like software that feels personal: configurable, thoughtfully designed, useful, and respectful of the person using it.
+That usually turns into a script, a bot, a browser userscript, or a Linux utility. I also study physics and follow astronomy, so those interests tend to find their way into my side projects.
 
 </td>
 <td width="42%" valign="top">
@@ -49,7 +47,7 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 
 <img src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" width="100%" alt="Abstract neon digital animation"/>
 
-**CURRENT VIBE**
+**CURRENT SETUP**
 
 <code>curious</code> · <code>independent</code> · <code>experimental</code>
 
@@ -68,7 +66,7 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 
 <div align="center">
 
-<sub>A living snapshot of the projects, languages and activity behind this digital playground · auto-refreshed by GitHub Actions.</sub>
+<sub>Generated SVGs from my public repositories and contribution history. GitHub Actions refreshes the cards.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/overview.dark.svg" />
@@ -133,7 +131,7 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 
 ---
 
-## 🎮 ZERO ARCADE — 2048
+## ZERO ARCADE — 2048
 
 <div align="center">
 
@@ -153,7 +151,7 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 
 ---
 
-## ◈ The things I gravitate towards
+## Things I work on
 
 <table>
 <tr>
@@ -180,10 +178,10 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 </tr>
 </table>
 
-## ⌘ Selected things I've been building
+## Selected projects
 
 <div align="center">
-<sub>A hand-picked shelf of experiments, tools and tiny quality-of-life upgrades.</sub>
+<sub>A few repositories worth opening.</sub>
 </div>
 
 <table>
@@ -275,7 +273,7 @@ Small data-processing and visualization experiments around asteroid datasets.
 <a href="https://github.com/GraveEaterMadison?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-%E2%86%97-17152b?style=for-the-badge&logo=github&logoColor=55e6d0"/></a>
 </div>
 
-## ⟡ My digital toolbox
+## Tools and languages
 
 <div align="center">
 
@@ -287,7 +285,7 @@ Small data-processing and visualization experiments around asteroid datasets.
 <img src="https://img.shields.io/badge/DESKTOP-HYPRLAND-55e6d0?style=flat-square&labelColor=11111f"/>
 <img src="https://img.shields.io/badge/WORKFLOW-TERMINAL%20FIRST-ff8fbd?style=flat-square&labelColor=11111f"/>
 
-<sub>A snapshot of tools and technologies that appear across my projects and experiments — not a proficiency ranking.</sub>
+<sub>These are tools used in my repositories and desktop setup. The icons aren't a skill ranking.</sub>
 
 <br/><br/>
 
@@ -295,7 +293,7 @@ Small data-processing and visualization experiments around asteroid datasets.
 
 </div>
 
-## ◉ Beyond the code
+## Outside the code
 
 <table>
 <tr>
@@ -303,7 +301,7 @@ Small data-processing and visualization experiments around asteroid datasets.
 
 ### 🎧 Soundtrack
 
-Music is part of the workflow: focused listening, jazz, cinematic soundtracks, and whatever else fits the moment.
+I usually have music on while I work. Jazz and focus playlists get a lot of time; the rest depends on the day.
 
 <div align="center">
 
@@ -322,7 +320,7 @@ Music is part of the workflow: focused listening, jazz, cinematic soundtracks, a
 
 ### 🍥 Anime & manga
 
-A little anime, a little manga, a lot of lists. MyAnimeList is where the watch/read history lives.
+I keep my anime and manga lists on MyAnimeList.
 
 <div align="center">
 
@@ -337,20 +335,20 @@ A little anime, a little manga, a lot of lists. MyAnimeList is where the watch/r
 
 ### 🌌 Science mode
 
-Physics, astronomy, mathematical ideas, and the joy of understanding how things work. Curiosity doesn't stop at the edge of a repository.
+I study physics and spend time reading about astronomy and mathematical ideas.
 
 </td>
 <td width="50%" valign="top">
 
 ### 🕹️ The tinkering side
 
-Desktop customization, self-hosted services, home-lab experiments, open-source apps, and making everyday tech behave exactly how it should.
+I also tinker with desktop setups, self-hosted services, and small home-lab projects.
 
 </td>
 </tr>
 </table>
 
-## ✧ A few favourites
+## Anime favourites
 
 <div align="center">
 
@@ -365,7 +363,7 @@ Desktop customization, self-hosted services, home-lab experiments, open-source a
 
 </div>
 
-## ◌ Elsewhere on the internet
+## Elsewhere
 
 <div align="center">
 
@@ -392,8 +390,8 @@ Desktop customization, self-hosted services, home-lab experiments, open-source a
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:55e6d0,50:8b5cf6,100:ff8fbd&section=footer" width="100%" alt=""/>
 
-### stay curious. keep making things.
-<sub>Not everything interesting needs to be a commit.</sub>
+### Thanks for stopping by.
+<sub>Browse the repositories if you want to see what I'm working on.</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=145&section=footer&color=0:080b18,35:19133d,70:5426a8,100:087f8c&animation=fadeIn" width="100%" alt=""/>
 
