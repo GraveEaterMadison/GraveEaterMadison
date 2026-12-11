@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=280&text=Z%20E%20R%20O&fontSize=92&color=0:080b18,25:19133d,55:5426a8,80:087f8c,100:080b18&stroke=55e6d0&strokeWidth=1&fontColor=ffffff&animation=fadeIn&fontAlignY=48&desc=CURIOUS%20BY%20DEFAULT%20%E2%80%A2%20CUSTOMIZE%20EVERYTHING&descSize=15&descAlignY=68&descColor=c9d5ff" width="100%" alt="Zero — curious by default, customize everything"/>
+<img src="./assets/visuals/hero.svg" width="100%" alt="Zero — curious by default, customize everything"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=850&color=55E6D0&center=true&vCenter=true&width=850&height=55&lines=Linux+is+home.+The+terminal+is+the+workshop.;Building+small+tools+for+very+specific+problems.;Media+systems+%E2%80%A2+Automation+%E2%80%A2+Open+source;Anime%2C+music%2C+science+%26+late-night+curiosity." alt="A few things about this profile"/>
 
@@ -68,7 +68,7 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 
 <div align="center">
 
-<sub>Self-hosted SVG visualizations generated from GitHub's GraphQL data. Refreshed automatically by GitHub Actions.</sub>
+<sub>A living snapshot of the projects, languages and activity behind this digital playground · auto-refreshed by GitHub Actions.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/overview.dark.svg" />
@@ -112,9 +112,12 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/GraveEaterMadison/GraveEaterMadison/output/github-snake-dark.svg" width="100%" alt="Animated snake moving through the GitHub contribution calendar"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GraveEaterMadison/GraveEaterMadison/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/GraveEaterMadison/GraveEaterMadison/output/github-snake.svg" width="100%" alt="Animated snake moving through the GitHub contribution calendar" />
+</picture>
 
-<sub>The snake animation is generated from the contribution calendar and refreshed automatically.</sub>
+<sub>Contribution snake · regenerated automatically alongside the activity visuals.</sub>
 
 </div>
 
@@ -166,7 +169,7 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 ## ⌘ Selected things I've been building
 
 <div align="center">
-<sub>A hand-picked shelf of projects — focused on what they do, not contribution counts.</sub>
+<sub>A hand-picked shelf of experiments, tools and tiny quality-of-life upgrades.</sub>
 </div>
 
 <table>
@@ -174,6 +177,7 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 <td width="50%" valign="top">
 
 <a href="https://github.com/GraveEaterMadison/LiChord">
+<img src="./assets/visuals/project-lichord.svg" width="100%" alt="LiChord — music, connected"/>
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=GraveEaterMadison&repo=LiChord&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="LiChord repository card"/>
 </a>
 
@@ -186,6 +190,7 @@ A multi-catalogue music addon with YouTube Music, YouTube and SoundCloud search,
 <td width="50%" valign="top">
 
 <a href="https://github.com/GraveEaterMadison/mdblist-player-scrobbler">
+<img src="./assets/visuals/project-mdblist.svg" width="100%" alt="MDBList Sync — local-first media"/>
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=GraveEaterMadison&repo=mdblist-player-scrobbler&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="MDBList Player Scrobbler repository card"/>
 </a>
 
@@ -200,6 +205,7 @@ A native Linux playback monitor built around MPRIS, Rust and a durable local SQL
 <td width="50%" valign="top">
 
 <a href="https://github.com/GraveEaterMadison/youtube-series-tracker">
+<img src="./assets/visuals/project-series.svg" width="100%" alt="Series Tracker — watch progress, your way"/>
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=GraveEaterMadison&repo=youtube-series-tracker&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="YouTube Series Tracker repository card"/>
 </a>
 
@@ -212,6 +218,7 @@ A local-first browser companion for turning YouTube playlists into a series libr
 <td width="50%" valign="top">
 
 <a href="https://github.com/GraveEaterMadison/Raspberry_pi_telegram_bot">
+<img src="./assets/visuals/project-lab.svg" width="100%" alt="Home Lab — experiments and utilities"/>
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=GraveEaterMadison&repo=Raspberry_pi_telegram_bot&theme=tokyonight&hide_border=true&description_lines_count=3" width="100%" alt="Raspberry Pi Telegram Bot repository card"/>
 </a>
 
@@ -258,7 +265,7 @@ Small data-processing and visualization experiments around asteroid datasets.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=linux,arch,bash,python,rust,kotlin,java,js,ts,html,css,git,docker,sqlite&perline=7" alt="Technology icons"/>
+<img src="https://skillicons.dev/icons?i=linux,arch,bash,python,rust,kotlin,java,js,ts,html,css,git,docker,sqlite&perline=7&theme=dark" alt="Technology icons"/>
 
 <br/><br/>
 
