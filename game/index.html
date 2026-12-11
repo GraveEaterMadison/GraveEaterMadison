@@ -3,39 +3,172 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090b18">
-<meta name="description" content="ZERO ARCADE — a neon 2048 puzzle.">
-<title>ZERO ARCADE — 2048</title>
+<meta name="theme-color" content="#171914">
+<meta name="description" content="2048. Merge matching tiles and try to reach 2048.">
+<title>2048 — Zero's games</title>
 <style>
-:root{color-scheme:dark;--bg:#090b18;--panel:#11152a;--line:#282d4a;--cyan:#55e6d0;--violet:#9b8cff;--pink:#ff8fbd;--muted:#a6aecb}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -10%,#28205a 0,transparent 48%),var(--bg);color:#f4f5ff;font:16px ui-sans-serif,system-ui,sans-serif;display:grid;place-items:center;padding:24px}
-main{width:min(100%,560px)}header{text-align:center;margin-bottom:22px}.eyebrow{color:var(--cyan);font:700 11px ui-monospace,monospace;letter-spacing:.28em}.title{font-size:clamp(42px,10vw,68px);font-weight:950;letter-spacing:-.07em;margin:7px 0;background:linear-gradient(90deg,var(--cyan),#fff,var(--pink));color:transparent;background-clip:text}.subtitle{color:var(--muted);font-size:13px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}.scores{display:flex;gap:8px}.score{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px 15px;min-width:86px;text-align:center}.score small{display:block;color:var(--muted);font:10px ui-monospace,monospace;letter-spacing:.15em}.score strong{font-size:22px}.btn{border:1px solid #51488a;background:#211d42;color:#fff;padding:12px 15px;border-radius:10px;font-weight:800;cursor:pointer}.btn:hover{border-color:var(--cyan);box-shadow:0 0 18px #55e6d033}
-.board-wrap{padding:12px;border:1px solid #37345f;border-radius:20px;background:linear-gradient(145deg,#17172f,#0d1020);box-shadow:0 18px 70px #0008,0 0 35px #8b5cf622}.board{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;touch-action:none}.cell{aspect-ratio:1;border-radius:12px;background:#20243b;display:grid;place-items:center;font-size:clamp(22px,7vw,40px);font-weight:900;color:#f7f6ff;transition:background .12s,transform .12s}.cell.filled{background:var(--tile);color:var(--ink,#151326);box-shadow:inset 0 0 0 1px #ffffff35,0 5px 18px #0003}.cell[data-v="2"]{--tile:#c6c3ff}.cell[data-v="4"]{--tile:#a8e9e2}.cell[data-v="8"]{--tile:#ffb9d4}.cell[data-v="16"]{--tile:#a58cff}.cell[data-v="32"]{--tile:#64d8cb}.cell[data-v="64"]{--tile:#ff8fbd}.cell[data-v="128"]{--tile:#e1d4ff;font-size:clamp(18px,5.5vw,32px)}.cell[data-v="256"]{--tile:#9cdbff;font-size:clamp(18px,5.5vw,32px)}.cell[data-v="512"]{--tile:#a0f0c1;font-size:clamp(18px,5.5vw,32px)}.cell[data-v="1024"],.cell[data-v="2048"]{--tile:#ffe69a;font-size:clamp(16px,5vw,27px)}
-.controls{display:grid;grid-template-columns:repeat(3,54px);gap:7px;justify-content:center;margin:17px auto 4px}.controls button{height:44px;border-radius:10px;border:1px solid var(--line);background:#171a31;color:#fff;font-size:20px}.controls button:active{background:#37305f}.hint{text-align:center;color:var(--muted);font-size:12px;margin:16px 0}.status{text-align:center;min-height:24px;color:var(--cyan);font-weight:700}.footer{text-align:center;margin-top:22px;color:#737c9f;font:10px ui-monospace,monospace;letter-spacing:.12em}
-@media(min-width:600px){.controls{display:none}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+:root{color-scheme:dark;--page:#171914;--panel:#22251e;--empty:#30342b;--ink:#f1efdf;--muted:#a8aa98;--accent:#d8f36a;--line:#414638}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--page);color:var(--ink);font:16px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;display:grid;place-items:center;padding:22px}
+main{width:min(100%,440px)}
+nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:0 0 13px;margin-bottom:26px;color:var(--muted);font-size:11px;letter-spacing:.08em}
+nav a{color:var(--accent);text-decoration:none}
+h1{font:800 clamp(46px,12vw,68px)/.95 system-ui,sans-serif;letter-spacing:-.075em;margin:0 0 8px}
+.intro{margin:0 0 23px;color:var(--muted);font-size:13px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.scores{display:flex;gap:8px}
+.score{min-width:78px;padding:7px 10px;background:var(--panel);border:1px solid var(--line);border-radius:5px}
+.score span{display:block;font-size:9px;letter-spacing:.12em;color:var(--muted)}
+.score strong{font:700 20px/1.4 system-ui,sans-serif}
+button{font:700 12px ui-monospace,monospace;cursor:pointer}
+#reset{padding:11px 13px;color:var(--page);background:var(--accent);border:0;border-radius:4px}
+#reset:hover{background:#e5ff8d}
+.board-frame{padding:9px;background:#414638;border:1px solid #59604b;border-radius:7px}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;touch-action:none}
+.cell{aspect-ratio:1;display:grid;place-items:center;background:var(--empty);border-radius:4px;color:#171914;font:800 clamp(22px,7vw,36px)/1 system-ui,sans-serif}
+.cell.filled{background:var(--tile);color:var(--tile-ink,#202219)}
+.cell[data-v="2"]{--tile:#e7e5d5}.cell[data-v="4"]{--tile:#d5dfad}.cell[data-v="8"]{--tile:#c1d77d}.cell[data-v="16"]{--tile:#a9c95c}.cell[data-v="32"]{--tile:#d9bd70}.cell[data-v="64"]{--tile:#d59c56}.cell[data-v="128"]{--tile:#c77c4e;font-size:clamp(19px,5.5vw,29px)}.cell[data-v="256"]{--tile:#bd694b;font-size:clamp(19px,5.5vw,29px)}.cell[data-v="512"]{--tile:#9a9d58;font-size:clamp(19px,5.5vw,29px)}.cell[data-v="1024"],.cell[data-v="2048"]{--tile:#d8f36a;font-size:clamp(17px,5vw,26px)}
+.controls{display:grid;grid-template-columns:repeat(3,48px);gap:6px;justify-content:center;margin:15px auto 0}
+.controls button{height:40px;border:1px solid var(--line);border-radius:4px;background:var(--panel);color:var(--ink);font-size:17px}
+.controls button:active{background:var(--accent);color:var(--page)}
+#status{min-height:24px;margin:14px 0 0;text-align:center;color:var(--accent);font-size:12px}
+.help{margin:8px 0 0;text-align:center;color:var(--muted);font-size:11px}
+footer{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);color:var(--muted);font-size:10px;display:flex;justify-content:space-between}
+@media(min-width:560px){.controls{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 <main>
-<header><div class="eyebrow">✦ ZERO'S PERSONAL ARCADE ✦</div><h1 class="title">2048</h1><div class="subtitle">Merge the tiles. Chase the impossible. Beat your best.</div></header>
-<div class="top"><div class="scores"><div class="score"><small>SCORE</small><strong id="score">0</strong></div><div class="score"><small>BEST</small><strong id="best">0</strong></div></div><button class="btn" id="reset">↻ NEW GAME</button></div>
-<div class="board-wrap"><div class="board" id="board" role="grid" aria-label="2048 game board"></div></div>
-<div class="controls" aria-label="Touch controls"><span></span><button data-dir="up" aria-label="Move up">↑</button><span></span><button data-dir="left" aria-label="Move left">←</button><button data-dir="down" aria-label="Move down">↓</button><button data-dir="right" aria-label="Move right">→</button></div>
-<p class="hint">USE <b>← ↑ → ↓</b> OR <b>W A S D</b> · SWIPE ON MOBILE</p><div class="status" id="status" aria-live="polite"></div>
-<div class="footer">BUILT FOR CURIOSITY · NO ADS · NO TRACKING · JUST ONE MORE ROUND</div>
+<nav><a href="../">ZERO / GAMES</a><span>01 — PUZZLE</span></nav>
+<h1>2048</h1>
+<p class="intro">Join matching numbers. Make a 2048 tile.</p>
+<div class="bar">
+  <div class="scores">
+    <div class="score"><span>SCORE</span><strong id="score">0</strong></div>
+    <div class="score"><span>BEST</span><strong id="best">0</strong></div>
+  </div>
+  <button id="reset" type="button">NEW GAME</button>
+</div>
+<div class="board-frame"><div class="board" id="board" role="grid" aria-label="2048 board"></div></div>
+<div class="controls" aria-label="Move tiles">
+  <span></span><button type="button" data-dir="up" aria-label="Up">↑</button><span></span>
+  <button type="button" data-dir="left" aria-label="Left">←</button>
+  <button type="button" data-dir="down" aria-label="Down">↓</button>
+  <button type="button" data-dir="right" aria-label="Right">→</button>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<p class="help">Arrow keys / WASD · Swipe on touchscreens</p>
+<footer><span>2048</span><span>Best score is saved in this browser.</span></footer>
 </main>
 <script>
-(()=>{const boardEl=document.querySelector('#board'),scoreEl=document.querySelector('#score'),bestEl=document.querySelector('#best'),statusEl=document.querySelector('#status');let grid,score,best=Number(localStorage.getItem('zero2048best')||0),over=false,won=false;
-const fresh=()=>{grid=Array.from({length:4},()=>Array(4).fill(0));score=0;over=false;won=false;statusEl.textContent='';spawn();spawn();render()};
-function spawn(){let empty=[];grid.forEach((r,y)=>r.forEach((v,x)=>{if(!v)empty.push([y,x])}));if(!empty.length)return;let [y,x]=empty[Math.floor(Math.random()*empty.length)];grid[y][x]=Math.random()<.9?2:4}
-function render(){boardEl.innerHTML='';grid.flat().forEach(v=>{let d=document.createElement('div');d.className='cell'+(v?' filled':'');if(v){d.textContent=v;d.dataset.v=String(v)}d.setAttribute('role','gridcell');boardEl.append(d)});scoreEl.textContent=score;best=Math.max(best,score);bestEl.textContent=best;localStorage.setItem('zero2048best',String(best))}
-function slide(a){let vals=a.filter(Boolean),out=[];for(let i=0;i<vals.length;i++){if(vals[i]===vals[i+1]){let n=vals[i]*2;out.push(n);score+=n;i++}else out.push(vals[i])}while(out.length<4)out.push(0);return out}
-function move(dir){if(over)return;let before=JSON.stringify(grid);if(dir==='left'||dir==='right'){grid=grid.map(r=>{let a=dir==='right'?[...r].reverse():r;let b=slide(a);return dir==='right'?b.reverse():b})}else{for(let x=0;x<4;x++){let a=grid.map(r=>r[x]);if(dir==='down')a.reverse();let b=slide(a);if(dir==='down')b.reverse();for(let y=0;y<4;y++)grid[y][x]=b[y]}}if(before===JSON.stringify(grid))return;spawn();if(!won&&grid.flat().includes(2048)){won=true;statusEl.textContent='✦ 2048 — YOU DID IT. KEEP GOING!'}render();if(!canMove()){over=true;statusEl.textContent='NO MORE MOVES — NEW GAME?'}}
-function canMove(){if(grid.some(r=>r.includes(0)))return true;for(let y=0;y<4;y++)for(let x=0;x<4;x++)if((x<3&&grid[y][x]===grid[y][x+1])||(y<3&&grid[y][x]===grid[y+1][x]))return true;return false}
-document.addEventListener('keydown',e=>{let k=e.key.toLowerCase(),dirs={arrowup:'up',w:'up',arrowdown:'down',s:'down',arrowleft:'left',a:'left',arrowright:'right',d:'right'};if(dirs[k]){e.preventDefault();move(dirs[k])}});
-document.querySelectorAll('[data-dir]').forEach(b=>b.addEventListener('click',()=>move(b.dataset.dir)));document.querySelector('#reset').addEventListener('click',fresh);
-let start=null;boardEl.addEventListener('touchstart',e=>{let t=e.changedTouches[0];start=[t.clientX,t.clientY]},{passive:true});boardEl.addEventListener('touchend',e=>{if(!start)return;let t=e.changedTouches[0],dx=t.clientX-start[0],dy=t.clientY-start[1];start=null;if(Math.max(Math.abs(dx),Math.abs(dy))<25)return;move(Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'))},{passive:true});fresh();
+(()=> {
+  const boardEl=document.querySelector('#board');
+  const scoreEl=document.querySelector('#score');
+  const bestEl=document.querySelector('#best');
+  const statusEl=document.querySelector('#status');
+  const readBest=()=>{try{return Number(localStorage.getItem('zero2048best'))||0}catch{return 0}};
+  let grid,score,best=readBest(),over=false,won=false;
+
+  function saveBest(){
+    best=Math.max(best,score);
+    try{localStorage.setItem('zero2048best',String(best))}catch{}
+  }
+  function spawn(){
+    const empty=[];
+    grid.forEach((row,y)=>row.forEach((value,x)=>{if(value===0)empty.push([y,x])}));
+    if(!empty.length)return;
+    const [y,x]=empty[Math.floor(Math.random()*empty.length)];
+    grid[y][x]=Math.random()<.9?2:4;
+  }
+  function render(){
+    boardEl.replaceChildren();
+    grid.flat().forEach(value=>{
+      const cell=document.createElement('div');
+      cell.className='cell'+(value?' filled':'');
+      if(value){cell.textContent=String(value);cell.dataset.v=String(value)}
+      cell.setAttribute('role','gridcell');
+      boardEl.append(cell);
+    });
+    scoreEl.textContent=String(score);
+    bestEl.textContent=String(best);
+  }
+  function slide(line){
+    const values=line.filter(Boolean),result=[];
+    for(let i=0;i<values.length;i++){
+      if(values[i]===values[i+1]){
+        const merged=values[i]*2;
+        result.push(merged);score+=merged;i++;
+      }else result.push(values[i]);
+    }
+    while(result.length<4)result.push(0);
+    return result;
+  }
+  function canMove(){
+    if(grid.some(row=>row.includes(0)))return true;
+    for(let y=0;y<4;y++)for(let x=0;x<4;x++){
+      if(x<3&&grid[y][x]===grid[y][x+1])return true;
+      if(y<3&&grid[y][x]===grid[y+1][x])return true;
+    }
+    return false;
+  }
+  function move(direction){
+    if(over)return;
+    const before=JSON.stringify(grid);
+    if(direction==='left'||direction==='right'){
+      grid=grid.map(row=>{
+        const line=direction==='right'?[...row].reverse():row;
+        const moved=slide(line);
+        return direction==='right'?moved.reverse():moved;
+      });
+    }else{
+      for(let x=0;x<4;x++){
+        let line=grid.map(row=>row[x]);
+        if(direction==='down')line.reverse();
+        line=slide(line);
+        if(direction==='down')line.reverse();
+        for(let y=0;y<4;y++)grid[y][x]=line[y];
+      }
+    }
+    if(before===JSON.stringify(grid))return;
+    spawn();
+    if(!won&&grid.flat().includes(2048)){
+      won=true;statusEl.textContent='You made 2048. Keep playing or start a new game.';
+    }
+    if(!canMove()){
+      over=true;statusEl.textContent='No moves left. Start a new game to play again.';
+    }
+    saveBest();render();
+  }
+  function newGame(){
+    grid=Array.from({length:4},()=>Array(4).fill(0));
+    score=0;over=false;won=false;statusEl.textContent='';
+    spawn();spawn();render();
+  }
+  const keys={arrowup:'up',w:'up',arrowdown:'down',s:'down',arrowleft:'left',a:'left',arrowright:'right',d:'right'};
+  document.addEventListener('keydown',event=>{
+    const target=event.target;
+    if(target instanceof HTMLElement&&['INPUT','TEXTAREA','BUTTON'].includes(target.tagName))return;
+    const direction=keys[event.key.toLowerCase()];
+    if(direction){event.preventDefault();move(direction)}
+  });
+  document.querySelectorAll('[data-dir]').forEach(button=>{
+    button.addEventListener('click',()=>move(button.dataset.dir));
+  });
+  document.querySelector('#reset').addEventListener('click',newGame);
+  let touchStart=null;
+  boardEl.addEventListener('touchstart',event=>{
+    const touch=event.changedTouches[0];touchStart=[touch.clientX,touch.clientY];
+  },{passive:true});
+  boardEl.addEventListener('touchend',event=>{
+    if(!touchStart)return;
+    const touch=event.changedTouches[0],dx=touch.clientX-touchStart[0],dy=touch.clientY-touchStart[1];
+    touchStart=null;
+    if(Math.max(Math.abs(dx),Math.abs(dy))<25)return;
+    move(Math.abs(dx)>Math.abs(dy)?(dx>0?'right':'left'):(dy>0?'down':'up'));
+  },{passive:true});
+  newGame();
 })();
 </script>
-</body></html>
+</body>
+</html>
