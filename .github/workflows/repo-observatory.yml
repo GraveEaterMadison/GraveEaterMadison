@@ -129,8 +129,10 @@ jobs:
       - name: Rebase generated report onto latest main
         if: always()
         run: |
+          git stash push --include-untracked -m "observatory-generated-report" || true
           git fetch origin main
           git rebase origin/main
+          git stash pop || true
 
       - name: Publish health card when it changes
         if: always()
