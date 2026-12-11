@@ -27,7 +27,7 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: ${{ github.repository_owner }}
-          cards: overview,momentum,contributions,lifetime,composition,rhythm,cadence,languages
+          cards: overview,momentum,contributions,lifetime,composition,rhythm,cadence,repositories,portfolio,languages
           output-dir: assets/profile
           themes: light,dark
           palette: purple
