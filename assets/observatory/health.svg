@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170">
+  <defs><linearGradient id="g"><stop stop-color="#17152b"/><stop offset="1" stop-color="#242044"/></linearGradient></defs>
+  <rect width="900" height="170" rx="18" fill="url(#g)"/>
+  <circle cx="48" cy="48" r="9" fill="#38d996"/>
+  <text x="72" y="55" fill="#f5f3ff" font-family="Arial,sans-serif" font-size="25" font-weight="700">REPO OBSERVATORY</text>
+  <text x="48" y="100" fill="#38d996" font-family="Arial,sans-serif" font-size="20" font-weight="700">ALL SYSTEMS OPERATIONAL</text>
+  <text x="48" y="133" fill="#c7c2df" font-family="Arial,sans-serif" font-size="15">5/5 checks passed  ·  Last check: 2026-12-11 18:47 UTC</text>
+  <text x="850" y="55" fill="#a99cff" text-anchor="end" font-family="monospace" font-size="14">24/7 MONITOR</text>
+</svg>
