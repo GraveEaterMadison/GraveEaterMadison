@@ -139,11 +139,13 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 
 <img src="https://raw.githubusercontent.com/GraveEaterMadison/GraveEaterMadison/main/game/preview.svg" width="100%" alt="Neon 2048 arcade game preview"/>
 
-<sub>The 2048 game is built and ready. GitHub Pages needs one-time activation before the live game can be opened from this profile.</sub>
+<sub>Live on GitHub Pages · keyboard, touch and swipe controls · local best score · no ads or tracking.</sub>
 
-<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/settings/pages"><img src="https://img.shields.io/badge/ONE_TIME_SETUP-ENABLE%20GITHUB%20PAGES-9b8cff?style=for-the-badge&logo=github" alt="Enable GitHub Pages"/></a>
+<a href="https://graveeatermadison.github.io/GraveEaterMadison/game/"><img src="https://img.shields.io/badge/PLAY-2048%20ARCADE-55e6d0?style=for-the-badge&logo=googleplay&logoColor=11111f" alt="Play 2048 arcade"/></a>
 &nbsp;
-<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/blob/main/game/index.html"><img src="https://img.shields.io/badge/VIEW-GAME%20SOURCE-55e6d0?style=for-the-badge&logo=github" alt="View game source"/></a>
+<a href="https://graveeatermadison.github.io/GraveEaterMadison/"><img src="https://img.shields.io/badge/OPEN-ARCADE%20HOME-9b8cff?style=for-the-badge&logo=github" alt="Open arcade home"/></a>
+&nbsp;
+<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/blob/main/game/index.html"><img src="https://img.shields.io/badge/VIEW-GAME%20SOURCE-17152b?style=for-the-badge&logo=github" alt="View game source"/></a>
 
 <sub>Keyboard, touch and swipe controls · local best score · no ads or tracking.</sub>
 
