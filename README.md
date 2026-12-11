@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=280&text=Z%20E%20R%20O&fontSize=92&color=0:080b18,25:19133d,55:5426a8,80:087f8c,100:080b18&stroke=55e6d0&strokeWidth=1&fontColor=ffffff&animation=fadeIn&fontAlignY=48&desc=CURIOUS%20BY%20DEFAULT%20%E2%80%A2%20CUSTOMIZE%20EVERYTHING&descSize=15&descAlignY=68&descColor=c9d5ff" width="100%" alt="Zero — curious by default, customize everything"/>
 
@@ -110,13 +110,11 @@ I like software that feels personal: configurable, thoughtfully designed, useful
   <img src="./assets/profile/languages.light.svg" width="100%" alt="Programming language treemap" />
 </picture>
 
-<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/actions/workflows/profile-visuals.yml"><img src="https://img.shields.io/badge/REFRESH%20THE%20GRAPHS-RUN%20WORKFLOW-5426a8?style=for-the-badge&logo=githubactions&logoColor=white" alt="Refresh profile graphs"/></a>
-
 <br/><br/>
 
 <img src="https://raw.githubusercontent.com/GraveEaterMadison/GraveEaterMadison/output/github-snake-dark.svg" width="100%" alt="Animated snake moving through the GitHub contribution calendar"/>
 
-<sub>The snake animation is generated from the contribution calendar and refreshed daily.</sub>
+<sub>The snake animation is generated from the contribution calendar and refreshed automatically.</sub>
 
 </div>
 
