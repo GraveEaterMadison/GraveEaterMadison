@@ -109,7 +109,7 @@ jobs:
             <circle cx="48" cy="48" r="9" fill="{color}"/>
             <text x="72" y="55" fill="#f5f3ff" font-family="Arial,sans-serif" font-size="25" font-weight="700">REPO OBSERVATORY</text>
             <text x="48" y="100" fill="{color}" font-family="Arial,sans-serif" font-size="20" font-weight="700">{label}</text>
-            <text x="48" y="133" fill="#c7c2df" font-family="Arial,sans-serif" font-size="15">{passed}/{total} checks passed  ·  Last check: {timestamp}</text>
+            <text x="48" y="133" fill="#c7c2df" font-family="Arial,sans-serif" font-size="15">{passed}/{total} checks passing  ·  monitored every 15 minutes</text>
             <text x="850" y="55" fill="#a99cff" text-anchor="end" font-family="monospace" font-size="14">24/7 MONITOR</text>
           </svg>'''
           Path("assets/observatory/health.svg").write_text(svg, encoding="utf-8")
