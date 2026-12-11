@@ -7,7 +7,7 @@ on:
     paths:
       - ".github/workflows/contribution-snake.yml"
   schedule:
-    - cron: "11 2 * * *"
+    - cron: "*/15 * * * *"
 
 permissions:
   contents: write
