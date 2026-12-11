@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - "game/**"
+      - "site/**"
       - ".github/workflows/deploy-arcade.yml"
 
 permissions:
@@ -28,10 +29,16 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
+      - name: Assemble arcade site
+        run: |
+          mkdir -p _site/game
+          cp -R game/. _site/game/
+          cp site/index.html _site/index.html
+          touch _site/.nojekyll
       - name: Upload game site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: game
+          path: _site
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
