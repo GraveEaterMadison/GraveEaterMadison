@@ -126,6 +126,12 @@ jobs:
               raise SystemExit(1)
           PY
 
+      - name: Rebase generated report onto latest main
+        if: always()
+        run: |
+          git fetch origin main
+          git rebase origin/main
+
       - name: Publish health card when it changes
         if: always()
         uses: stefanzweifel/git-auto-commit-action@v5
