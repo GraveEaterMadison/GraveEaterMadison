@@ -110,6 +110,16 @@ I like software that feels personal: configurable, thoughtfully designed, useful
   <img src="./assets/profile/languages.light.svg" width="100%" alt="Programming language treemap" />
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/repositories.dark.svg" />
+  <img src="./assets/profile/repositories.light.svg" width="100%" alt="Most active repositories ranked by recent contributions" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/portfolio.dark.svg" />
+  <img src="./assets/profile/portfolio.light.svg" width="100%" alt="Repository portfolio timeline" />
+</picture>
+
 <br/><br/>
 
 <picture>
@@ -123,17 +133,19 @@ I like software that feels personal: configurable, thoughtfully designed, useful
 
 ---
 
-## 🎮 ZERO ARCADE — play a round
+## 🎮 ZERO ARCADE — 2048
 
 <div align="center">
 
-<a href="https://graveeatermadison.github.io/GraveEaterMadison/game/">
-  <img src="https://raw.githubusercontent.com/GraveEaterMadison/GraveEaterMadison/main/game/preview.svg" width="100%" alt="Neon 2048 arcade game preview — click to play"/>
-</a>
+<img src="https://raw.githubusercontent.com/GraveEaterMadison/GraveEaterMadison/main/game/preview.svg" width="100%" alt="Neon 2048 arcade game preview"/>
 
-<a href="https://graveeatermadison.github.io/GraveEaterMadison/game/"><img src="https://img.shields.io/badge/▶%20PLAY%202048-LIVE%20ARCADE-55e6d0?style=for-the-badge&labelColor=17152b" alt="Play 2048"/></a>
+<sub>The 2048 game is built and ready. GitHub Pages needs one-time activation before the live game can be opened from this profile.</sub>
 
-<sub>A playable neon 2048 puzzle. Keyboard, touch and swipe controls. Personal best saved in your browser. No ads, no tracking.</sub>
+<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/settings/pages"><img src="https://img.shields.io/badge/ONE_TIME_SETUP-ENABLE%20GITHUB%20PAGES-9b8cff?style=for-the-badge&logo=github" alt="Enable GitHub Pages"/></a>
+&nbsp;
+<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/blob/main/game/index.html"><img src="https://img.shields.io/badge/VIEW-GAME%20SOURCE-55e6d0?style=for-the-badge&logo=github" alt="View game source"/></a>
+
+<sub>Keyboard, touch and swipe controls · local best score · no ads or tracking.</sub>
 
 </div>
 
@@ -275,6 +287,10 @@ Small data-processing and visualization experiments around asteroid datasets.
 
 <sub>A snapshot of tools and technologies that appear across my projects and experiments — not a proficiency ranking.</sub>
 
+<br/><br/>
+
+<a href="https://skyline.github.com/GraveEaterMadison"><img src="https://img.shields.io/badge/EXPLORE-MY%20GITHUB%20SKYLINE-9b8cff?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub Skyline"/></a>
+
 </div>
 
 ## ◉ Beyond the code
@@ -290,6 +306,12 @@ Music is part of the workflow: focused listening, jazz, cinematic soundtracks, a
 <div align="center">
 
 [![Spotify](https://spotify-github-profile.kittinanx.com/api/view?uid=314q3t55yibgfdceuqbdd3g26pyq&cover_image=true&theme=novatorem&show_offline=false&background_color=000000&interchange=true&bar_color=53b14f&bar_color_cover=false)](https://open.spotify.com/user/314q3t55yibgfdceuqbdd3g26pyq)
+
+<br/>
+
+[![Last.fm recently played](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=Zeroyogurt&theme=tokyonight&count=4&width=560&stats=compact&footer=wave&bg_color=0d1117&text_color=f4f5ff&artist_color=9b8cff&meta_color=a6aecb&accent_color=55e6d0)](https://www.last.fm/user/Zeroyogurt)
+
+<sub>Recent listening from Last.fm · may take a few minutes to reflect a new scrobble.</sub>
 
 </div>
 
