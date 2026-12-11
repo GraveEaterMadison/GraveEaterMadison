@@ -7,19 +7,25 @@ on:
     paths:
       - ".github/workflows/contribution-snake.yml"
   schedule:
-    - cron: "*/15 * * * *"
+    # Keep this offset from the hour to reduce schedule queue delays.
+    - cron: "7,22,37,52 * * * *"
 
 permissions:
   contents: write
 
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Generate snake animation
-        uses: Platane/snk@v3
+        uses: Platane/snk@3a66a51ca8eaecc1e841bc8baae39bd88079e57419850d1ed005eee2bbfce940
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
