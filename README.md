@@ -125,21 +125,16 @@ That usually turns into a script, a bot, a browser userscript, or a Linux utilit
   <img src="https://raw.githubusercontent.com/GraveEaterMadison/GraveEaterMadison/output/github-snake.svg" width="100%" alt="Animated snake moving through the GitHub contribution calendar" />
 </picture>
 
-<sub>Contribution snake · regenerated automatically alongside the activity visuals.</sub>
 
 </div>
 
 ---
 
-## 🔭 Repo Observatory
+## Repository health
 
 <div align="center">
 
-<img src="./assets/observatory/health.svg" width="100%" alt="Live repository health monitor"/>
-
-<sub>Automated checks for profile SVGs, contribution snake assets, GitHub Pages and the arcade. Runs every 15 minutes, all day, every day.</sub>
-
-<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/actions/workflows/repo-observatory.yml"><img src="https://img.shields.io/badge/OPEN-REPO%20OBSERVATORY-55e6d0?style=for-the-badge&logo=githubactions&logoColor=11111f" alt="Open Repo Observatory workflow"/></a>
+<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/actions/workflows/repo-observatory.yml"><img src="./assets/observatory/health.svg" width="100%" alt="Repository health checks"/></a>
 
 </div>
 
