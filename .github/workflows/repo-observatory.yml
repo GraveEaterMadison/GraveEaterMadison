@@ -7,8 +7,8 @@ on:
     paths:
       - ".github/workflows/repo-observatory.yml"
   schedule:
-    # 24/7 checks, offset from the hour to reduce queue contention.
-    - cron: "11,26,41,56 * * * *"
+    # Every 15 minutes, offset from the hour and other repository workflows.
+    - cron: "13,28,43,58 * * * *"
 
 permissions:
   contents: write
