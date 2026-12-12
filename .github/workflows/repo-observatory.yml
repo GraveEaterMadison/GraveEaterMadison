@@ -7,8 +7,8 @@ on:
     paths:
       - ".github/workflows/repo-observatory.yml"
   schedule:
-    # Every 15 minutes, offset from the hour and other repository workflows.
-    - cron: "13,28,43,58 * * * *"
+    # Hourly, staggered from the profile and snake workflows.
+    - cron: "29 * * * *"
 
 permissions:
   contents: write
@@ -37,7 +37,6 @@ jobs:
           import os
           import time
           import urllib.request
-          import urllib.error
           import xml.etree.ElementTree as ET
           from pathlib import Path
           from datetime import datetime, timezone
