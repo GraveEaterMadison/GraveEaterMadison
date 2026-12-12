@@ -7,8 +7,8 @@ on:
     paths:
       - ".github/workflows/contribution-snake.yml"
   schedule:
-    # Every 15 minutes, separated from profile rendering and observatory checks.
-    - cron: "10,25,40,55 * * * *"
+    # Hourly, staggered from the profile and observatory workflows.
+    - cron: "23 * * * *"
 
 permissions:
   contents: write
