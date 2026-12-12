@@ -7,8 +7,8 @@ on:
     paths:
       - ".github/workflows/contribution-snake.yml"
   schedule:
-    # Keep a quarter-hour cadence, offset from the busiest minute.
-    - cron: "3,18,33,48 * * * *"
+    # Every 15 minutes, separated from profile rendering and observatory checks.
+    - cron: "10,25,40,55 * * * *"
 
 permissions:
   contents: write
