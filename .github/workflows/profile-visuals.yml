@@ -3,8 +3,8 @@ name: Refresh profile visualizations
 on:
   workflow_dispatch:
   schedule:
-    # Avoid the top of the hour, when GitHub Actions is busiest.
-    - cron: "7,22,37,52 * * * *"
+    # Keep a quarter-hour cadence, offset from the busiest minute.
+    - cron: "3,18,33,48 * * * *"
   push:
     branches: [main]
     paths:
