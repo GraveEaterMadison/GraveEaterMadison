@@ -3,8 +3,8 @@ name: Refresh profile visualizations
 on:
   workflow_dispatch:
   schedule:
-    # Every 15 minutes, offset from the hour and other repository workflows.
-    - cron: "7,22,37,52 * * * *"
+    # Hourly, away from the top of the hour to reduce scheduler contention.
+    - cron: "17 * * * *"
   push:
     branches: [main]
     paths:
