@@ -7,8 +7,8 @@ on:
     paths:
       - ".github/workflows/contribution-snake.yml"
   schedule:
-    # Keep this offset from the hour to reduce schedule queue delays.
-    - cron: "7,22,37,52 * * * *"
+    # Keep a quarter-hour cadence, offset from the busiest minute.
+    - cron: "3,18,33,48 * * * *"
 
 permissions:
   contents: write
