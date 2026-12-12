@@ -1,0 +1,13 @@
+name = "graveeatermadison-actions-watchdog"
+main = "src/index.js"
+compatibility_date = "2026-12-12"
+
+[vars]
+GITHUB_OWNER = "GraveEaterMadison"
+GITHUB_REPO = "GraveEaterMadison"
+GITHUB_REF = "main"
+
+[triggers]
+# Run just after all three native GitHub cron slots. The Worker checks whether
+# each workflow already ran recently and dispatches only when it appears stale.
+crons = ["14,29,44,59 * * * *"]
