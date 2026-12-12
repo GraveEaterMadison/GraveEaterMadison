@@ -2,6 +2,10 @@ name: Actions schedule canary
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/schedule-canary.yml"
   schedule:
     # Minimal hourly probe to distinguish scheduler delivery from job failures.
     - cron: "5 * * * *"
