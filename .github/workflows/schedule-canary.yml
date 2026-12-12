@@ -1,0 +1,35 @@
+name: Actions schedule canary
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Minimal hourly probe to distinguish scheduler delivery from job failures.
+    - cron: "5 * * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: actions-schedule-canary
+  cancel-in-progress: true
+
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Record scheduler heartbeat
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          SHA: ${{ github.sha }}
+        run: |
+          {
+            echo "## Actions scheduler heartbeat"
+            echo
+            echo "- Event: `$EVENT_NAME`"
+            echo "- Scheduled expression: `$SCHEDULE`"
+            echo "- Commit: `$SHA`"
+            echo "- Runner UTC time: `$(date -u '+%Y-%m-%d %H:%M:%S UTC')`"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "Heartbeat received: event=$EVENT_NAME schedule=$SCHEDULE"
