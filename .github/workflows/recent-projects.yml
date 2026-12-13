@@ -1,0 +1,50 @@
+name: Update recently pushed projects
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "31 5 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recently-updated-projects
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Refresh the list and commit only when changed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            node scripts/update-recent-projects.mjs
+            if git diff --quiet -- README.md; then
+              echo "Recently updated project list is unchanged."
+              exit 0
+            fi
+            git add README.md
+            git commit -m "chore(profile): update recently pushed projects [skip ci]"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying against latest main."
+          done
+          echo "::error::Could not publish the recently updated project list."
+          exit 1

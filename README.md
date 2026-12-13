@@ -187,6 +187,12 @@ That usually turns into a script, a bot, a browser userscript, or a Linux utilit
 </tr>
 </table>
 
+## Recently updated public projects
+
+<!--RECENT:START-->
+_The five most recently pushed public repositories are updated daily._
+<!--RECENT:END-->
+
 ## Selected projects
 
 <div align="center">
