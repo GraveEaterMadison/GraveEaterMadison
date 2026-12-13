@@ -23,11 +23,7 @@ jobs:
       - name: Check README and site links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
-          args: --verbose --no-progress --exclude 'site/game/?
-          output: ${{ runner.temp }}/lychee-report.md
-          fail: true
-          jobSummary: true
- README.md site/
+          args: --verbose --no-progress --exclude 'site/game/?$' README.md site/
           output: ${{ runner.temp }}/lychee-report.md
           fail: true
           jobSummary: true
