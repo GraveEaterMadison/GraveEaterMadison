@@ -75,6 +75,7 @@ jobs:
   snake:
     name: Generate contribution snake
     needs: cards
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
