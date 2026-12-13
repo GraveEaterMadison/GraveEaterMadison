@@ -1,72 +1,46 @@
-# Independent GitHub Actions scheduler watchdog
+# Profile refresh scheduler
 
-GitHub's native `schedule` events are best-effort. This Worker provides an independent fallback for the profile SVG workflows.
+The repository has one native GitHub Actions workflow for all generated profile assets.
 
-## What it does
+## Refresh workflow
 
-Every 15 minutes, Cloudflare Workers Cron Triggers invoke this Worker. For each workflow it:
+`.github/workflows/refresh.yml` runs at minutes **7, 22, 37, and 52 UTC** (every 15 minutes) and can also be started manually.
 
-1. Queries GitHub for the latest run on `main`.
-2. Skips dispatch if a run is queued/in progress or was created in the last 13 minutes.
-3. Otherwise calls GitHub's `workflow_dispatch` API for that workflow.
+The workflow runs three jobs in order:
 
-It watches:
+1. **Cards** renders the profile SVGs and commits only when files change.
+2. **Snake** generates the two contribution-snake SVGs and publishes them to the existing `output` branch.
+3. **Health** runs even if cards or snake fail. It parses every SVG under `assets/` and `game/`, checks both published snake files and the GitHub Pages endpoints, then updates `assets/observatory/health.svg`.
 
-- `.github/workflows/profile-visuals.yml`
-- `.github/workflows/contribution-snake.yml`
-- `.github/workflows/repo-observatory.yml`
+The workflow uses one concurrency group. Main-branch commits are rebased onto the latest `main` and retried before pushing, so generated updates do not overwrite unrelated commits. The snake output branch and generated file paths remain unchanged.
 
-The native GitHub schedules remain enabled. The Worker is a watchdog, not a second unconditional scheduler, so it normally avoids duplicate runs when GitHub's own scheduler is healthy.
+## Independent fallback
 
-## One-time setup
+GitHub scheduled events are best-effort. The optional Cloudflare Worker checks the latest run of `refresh.yml` every 15 minutes at minutes 14, 29, 44, and 59 UTC. If no run is active or recent, it dispatches the refresh workflow. This is a fallback, not a replacement for GitHub's native schedule.
 
-### 1. Create a narrowly scoped GitHub token
+The Worker is **not considered deployed until its Cloudflare deployment and Cron Trigger are verified**.
 
-Create a fine-grained personal access token at https://github.com/settings/personal-access-tokens/new.
+### One-time deployment
 
-- Resource owner: `GraveEaterMadison`
-- Repository access: only `GraveEaterMadison`
-- Repository permissions:
-  - **Actions: Read and write**
-
-The token is used only to inspect workflow runs and dispatch the three workflows. Do not put it in this repository or commit it.
-
-### 2. Deploy the Worker
-
-Install Node.js, then from this directory run:
+1. Create a fine-grained GitHub token for this repository only, with **Actions: Read and write**. Do not put it in the repository or share it in chat.
+2. From `scheduler/cloudflare-worker/`, authenticate to Cloudflare and store the token as an encrypted Worker secret.
+3. Deploy and verify the Cron Trigger:
 
 ```bash
 npx wrangler login
 npx wrangler secret put GITHUB_TOKEN
 npx wrangler deploy
-```
-
-When prompted for `GITHUB_TOKEN`, paste the fine-grained token. Wrangler uploads it as an encrypted Worker secret. The cron expression is already configured in `wrangler.toml`.
-
-### 3. Verify it
-
-Run:
-
-```bash
 npx wrangler tail graveeatermadison-actions-watchdog
 ```
 
-At the next quarter-hour check, logs should show either:
+The Worker configuration contains the repository owner, repository name, default branch, and 15-minute Cron Trigger. The token is used to inspect workflow runs and call `workflow_dispatch`.
 
-- `SKIP ... latest run is ... minutes old` when GitHub's native schedule worked; or
-- `DISPATCHED ...` when the workflow had no recent run.
+### Expected behavior
 
-Then inspect https://github.com/GraveEaterMadison/GraveEaterMadison/actions. Fallback runs appear as `workflow_dispatch`, not `schedule`.
+- `SKIP refresh.yml`: a run is active or was created within the 13-minute freshness window.
+- `DISPATCHED refresh.yml`: no active or recent run was found, so the Worker requested a fallback run.
+- HTTP 401/403: check token expiry and Actions read/write permission.
+- HTTP 404: check the repository and workflow filename.
+- No logs: check the Worker's deployment and Cron Trigger in Cloudflare.
 
-## Timing and reliability
-
-The Worker runs at minutes 14, 29, 44, and 59 UTC. These are just after the current GitHub schedules at minutes 7/10/13, 22/25/28, 37/40/43, and 52/55/58. The 13-minute freshness window avoids dispatching when a native run has already been created.
-
-Cloudflare Cron Triggers are independent of GitHub Actions' cron scheduler, but no hosted scheduler is infallible. Check Worker logs and GitHub Actions history periodically.
-
-## Troubleshooting
-
-- HTTP 401/403: regenerate the fine-grained token and confirm **Actions: Read and write** for this exact repository.
-- HTTP 404: verify the repository name and workflow filenames.
-- No Worker logs: confirm the Worker is deployed and its Cron Trigger appears under Settings → Triggers.
-- The Worker cannot create scheduled GitHub runs without the token; never expose the token in a URL, source file, or log.
+Fallback runs appear as `workflow_dispatch`, not `schedule`. Neither scheduler guarantees an exact start time; inspect GitHub Actions and Worker logs when diagnosing missed refreshes.

@@ -1,0 +1,261 @@
+name: Refresh profile assets
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/refresh.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    name: Render profile cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Fast-forward to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: Render profile cards
+        id: cards
+        uses: seijikohara/profile-cards-action@ae2000130dd7676ce46b1109daa0b6fe8a6d921c # v1.17.7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: ${{ github.repository_owner }}
+          cards: overview,momentum,contributions,lifetime,composition,rhythm,cadence,repositories,portfolio,languages
+          output-dir: assets/profile
+          themes: light,dark
+          palette: purple
+          commit: false
+
+      - name: Commit generated cards to latest main
+        env:
+          CHANGED: ${{ steps.cards.outputs.changed }}
+        run: |
+          if [ "$CHANGED" != "true" ]; then
+            echo "Profile cards are unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile
+          if git diff --cached --quiet; then
+            echo "No card changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(profile): refresh visual cards [skip ci]"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying against latest main."
+          done
+          echo "::error::Could not publish profile cards after three attempts."
+          exit 1
+
+  snake:
+    name: Generate contribution snake
+    needs: cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Fast-forward to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: Generate snake animation
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Publish animation to output branch
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  health:
+    name: Validate SVGs and published pages
+    needs: [cards, snake]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Fast-forward to latest main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: Validate every SVG and check published endpoints
+        id: checks
+        env:
+          REPOSITORY: ${{ github.repository }}
+        run: |
+          python - <<'PY'
+          import os
+          import time
+          import urllib.request
+          import xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          checks = []
+
+          def record(name, ok, detail):
+              checks.append((name, bool(ok), str(detail)))
+              print(("PASS" if ok else "FAIL") + " | " + name + " | " + str(detail))
+
+          svg_paths = sorted(
+              list(Path("assets").rglob("*.svg")) +
+              list(Path("game").rglob("*.svg"))
+          )
+          valid = 0
+          for path in svg_paths:
+              try:
+                  root = ET.parse(path).getroot()
+                  if root.tag.split("}")[-1] != "svg":
+                      raise ValueError("root element is not SVG")
+                  valid += 1
+                  record(f"SVG: {path}", True, "valid XML")
+              except Exception as exc:
+                  record(f"SVG: {path}", False, exc)
+          record("SVG inventory", bool(svg_paths), f"{valid}/{len(svg_paths)} valid")
+
+          def fetch(url):
+              request = urllib.request.Request(url, headers={"User-Agent": "Repo-Refresh-Health/1.0"})
+              last_error = None
+              for attempt in range(3):
+                  try:
+                      with urllib.request.urlopen(request, timeout=15) as response:
+                          return response.status, response.read()
+                  except Exception as exc:
+                      last_error = exc
+                      time.sleep(attempt + 1)
+              raise last_error
+
+          owner, repository = os.environ["REPOSITORY"].split("/", 1)
+          for filename in ("github-snake.svg", "github-snake-dark.svg"):
+              url = f"https://raw.githubusercontent.com/{owner}/{repository}/output/{filename}"
+              try:
+                  status, data = fetch(url)
+                  root = ET.fromstring(data)
+                  ok = status == 200 and root.tag.split("}")[-1] == "svg"
+                  record(f"Published snake: {filename}", ok, f"HTTP {status}; valid SVG")
+              except Exception as exc:
+                  record(f"Published snake: {filename}", False, exc)
+
+          for label, url in (
+              ("GitHub Pages home", f"https://{owner.lower()}.github.io/{repository}/"),
+              ("2048 arcade", f"https://{owner.lower()}.github.io/{repository}/game/"),
+          ):
+              try:
+                  status, data = fetch(url)
+                  record(label, 200 <= status < 400, f"HTTP {status}; {len(data):,} bytes")
+              except Exception as exc:
+                  record(label, False, exc)
+
+          passed = sum(ok for _, ok, _ in checks)
+          total = len(checks)
+          healthy = passed == total
+          timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+          color = "#38d996" if healthy else "#ff657a"
+          label = "All repository checks passing" if healthy else "Repository checks need attention"
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96">
+            <rect x="1" y="1" width="898" height="94" rx="12" fill="#111827" stroke="#30394b" stroke-width="2"/>
+            <circle cx="34" cy="48" r="7" fill="{color}"/>
+            <text x="58" y="56" fill="#f3f4f6" font-family="Arial,sans-serif" font-size="24" font-weight="600">{label}</text>
+            <text x="860" y="56" fill="{color}" text-anchor="end" font-family="Arial,sans-serif" font-size="20" font-weight="600">{passed}/{total}</text>
+          </svg>'''
+          ET.fromstring(svg)
+          Path("assets/observatory").mkdir(parents=True, exist_ok=True)
+          Path("assets/observatory/health.svg").write_text(svg, encoding="utf-8")
+
+          summary = [
+              "# Repository refresh health",
+              "",
+              f"**Result:** {'PASS' if healthy else 'FAIL'} ({passed}/{total})",
+              f"**Checked:** {timestamp}",
+              "",
+              "| Check | Result | Details |",
+              "|---|---:|---|",
+          ]
+          for name, ok, detail in checks:
+              safe = detail.replace("|", "\\|").replace("\\n", " ")
+              summary.append(f"| {name} | {'PASS' if ok else 'FAIL'} | {safe} |")
+          Path(os.environ["GITHUB_STEP_SUMMARY"]).write_text("\\n".join(summary) + "\\n", encoding="utf-8")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"healthy={'true' if healthy else 'false'}\\n")
+          PY
+
+      - name: Commit health card to latest main
+        if: always()
+        run: |
+          if [ ! -f assets/observatory/health.svg ]; then
+            echo "Health card was not generated; nothing to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/observatory/health.svg
+          if git diff --cached --quiet; then
+            echo "Health card is unchanged."
+            exit 0
+          fi
+          git commit -m "chore(observatory): update health card [skip ci]"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt $attempt failed; retrying against latest main."
+          done
+          echo "::error::Could not publish health card after three attempts."
+          exit 1
+
+      - name: Fail the job when checks failed
+        if: steps.checks.outcome == 'failure' || steps.checks.outputs.healthy != 'true'
+        run: |
+          echo "::error::One or more SVG, snake, or Pages checks failed. See the job summary."
+          exit 1

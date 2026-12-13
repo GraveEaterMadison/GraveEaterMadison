@@ -134,7 +134,7 @@ That usually turns into a script, a bot, a browser userscript, or a Linux utilit
 
 <div align="center">
 
-<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/actions/workflows/repo-observatory.yml"><img src="./assets/observatory/health.svg" width="100%" alt="Repository health checks"/></a>
+<a href="https://github.com/GraveEaterMadison/GraveEaterMadison/actions/workflows/refresh.yml"><img src="./assets/observatory/health.svg" width="100%" alt="Repository health checks"/></a>
 
 </div>
 
