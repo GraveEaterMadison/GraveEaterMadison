@@ -1,8 +1,4 @@
-const WORKFLOWS = [
-  "profile-visuals.yml",
-  "contribution-snake.yml",
-  "repo-observatory.yml",
-];
+const WORKFLOWS = ["refresh.yml"];
 
 const API = "https://api.github.com";
 const FRESH_MS = 13 * 60 * 1000;
@@ -20,8 +16,6 @@ async function dispatchIfStale(workflow, env) {
   const base = `${API}/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/actions/workflows/${workflow}`;
   const auth = headers(env.GITHUB_TOKEN);
 
-  // If GitHub's own schedule has already created a recent run, do nothing.
-  // This makes Cloudflare a watchdog/fallback rather than a duplicate scheduler.
   const listResponse = await fetch(`${base}/runs?branch=${env.GITHUB_REF}&per_page=1`, {
     headers: auth,
   });
@@ -36,7 +30,7 @@ async function dispatchIfStale(workflow, env) {
 
   if (latest) {
     const age = Date.now() - Date.parse(latest.created_at);
-    const active = ["queued", "in_progress", "waiting", "requested"].includes(latest.status);
+    const active = ["queued", "in_progress", "waiting", "requested", "pending"].includes(latest.status);
 
     if (active) {
       console.log(`SKIP ${workflow}: run #${latest.run_number} is ${latest.status}`);
@@ -70,24 +64,14 @@ async function runWatchdog(env, cron) {
   }
 
   console.log(`Watchdog started. Cron: ${cron || "manual"}`);
-  const results = [];
-
-  // Sequential calls keep API traffic predictable and make logs easy to read.
-  for (const workflow of WORKFLOWS) {
-    try {
-      results.push(await dispatchIfStale(workflow, env));
-    } catch (error) {
-      console.error(error.message);
-      results.push({ workflow, action: "error", error: error.message });
-    }
+  let result;
+  try {
+    result = await dispatchIfStale(WORKFLOWS[0], env);
+  } catch (error) {
+    console.error(error.message);
+    throw error;
   }
-
-  const failures = results.filter((item) => item.action === "error");
-  console.log(`Watchdog finished: ${results.length - failures.length}/${results.length} checks completed`);
-
-  if (failures.length) {
-    throw new Error(`${failures.length} workflow watchdog check(s) failed`);
-  }
+  console.log(`Watchdog finished: ${result.action}`);
 }
 
 export default {

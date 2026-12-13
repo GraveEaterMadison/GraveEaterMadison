@@ -148,7 +148,8 @@ footer{margin-top:28px;padding-top:12px;border-top:1px solid var(--line);color:v
   const keys={arrowup:'up',w:'up',arrowdown:'down',s:'down',arrowleft:'left',a:'left',arrowright:'right',d:'right'};
   document.addEventListener('keydown',event=>{
     const target=event.target;
-    if(target instanceof HTMLElement&&['INPUT','TEXTAREA','BUTTON'].includes(target.tagName))return;
+    if(event.ctrlKey||event.metaKey||event.altKey)return;
+    if(target instanceof HTMLElement&&(['INPUT','TEXTAREA','SELECT'].includes(target.tagName)||target.isContentEditable))return;
     const direction=keys[event.key.toLowerCase()];
     if(direction){event.preventDefault();move(direction)}
   });
