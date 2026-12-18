@@ -69,53 +69,53 @@ That usually turns into a script, a bot, a browser userscript, or a Linux utilit
 <sub>Generated SVGs from my public repositories and contribution history. GitHub Actions refreshes the cards.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/overview.dark.svg" />
-  <img src="./assets/profile/overview.light.svg" width="100%" alt="GitHub profile overview" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/overview.dark.svg?v=green-20261218" />
+  <img src="./assets/profile/overview.light.svg?v=green-20261218" width="100%" alt="GitHub profile overview" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/momentum.dark.svg" />
-  <img src="./assets/profile/momentum.light.svg" width="100%" alt="Contribution momentum over time" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/momentum.dark.svg?v=green-20261218" />
+  <img src="./assets/profile/momentum.light.svg?v=green-20261218" width="100%" alt="Contribution momentum over time" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/contributions.dark.svg" />
-  <img src="./assets/profile/contributions.light.svg" width="100%" alt="3D contribution calendar and activity streaks" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/contributions.dark.svg?v=green-20261218" />
+  <img src="./assets/profile/contributions.light.svg?v=green-20261218" width="100%" alt="3D contribution calendar and activity streaks" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/lifetime.dark.svg" />
-  <img src="./assets/profile/lifetime.light.svg" width="100%" alt="Lifetime contribution history" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/lifetime.dark.svg?v=green-20261218" />
+  <img src="./assets/profile/lifetime.light.svg?v=green-20261218" width="100%" alt="Lifetime contribution history" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/composition.dark.svg" />
-  <img src="./assets/profile/composition.light.svg" width="100%" alt="Contribution type composition by year" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/composition.dark.svg?v=green-20261218" />
+  <img src="./assets/profile/composition.light.svg?v=green-20261218" width="100%" alt="Contribution type composition by year" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/rhythm.dark.svg" />
-  <img src="./assets/profile/rhythm.light.svg" width="100%" alt="Contribution rhythm by weekday and month" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/rhythm.dark.svg?v=green-20261218" />
+  <img src="./assets/profile/rhythm.light.svg?v=green-20261218" width="100%" alt="Contribution rhythm by weekday and month" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/cadence.dark.svg" />
-  <img src="./assets/profile/cadence.light.svg" width="100%" alt="Commit cadence by weekday and hour" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/cadence.dark.svg?v=green-20261218" />
+  <img src="./assets/profile/cadence.light.svg?v=green-20261218" width="100%" alt="Commit cadence by weekday and hour" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/languages.dark.svg" />
-  <img src="./assets/profile/languages.light.svg" width="100%" alt="Programming language treemap" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/languages.dark.svg?v=green-20261218" />
+  <img src="./assets/profile/languages.light.svg?v=green-20261218" width="100%" alt="Programming language treemap" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/repositories.dark.svg" />
-  <img src="./assets/profile/repositories.light.svg" width="100%" alt="Most active repositories ranked by recent contributions" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/repositories.dark.svg?v=green-20261218" />
+  <img src="./assets/profile/repositories.light.svg?v=green-20261218" width="100%" alt="Most active repositories ranked by recent contributions" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/portfolio.dark.svg" />
-  <img src="./assets/profile/portfolio.light.svg" width="100%" alt="Repository portfolio timeline" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/portfolio.dark.svg?v=green-20261218" />
+  <img src="./assets/profile/portfolio.light.svg?v=green-20261218" width="100%" alt="Repository portfolio timeline" />
 </picture>
 
 <br/><br/>
