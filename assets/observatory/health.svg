@@ -2,5 +2,5 @@
   <rect x="1" y="1" width="898" height="94" rx="12" fill="#111827" stroke="#30394b" stroke-width="2"/>
   <circle cx="34" cy="48" r="7" fill="#38d996"/>
   <text x="58" y="56" fill="#f3f4f6" font-family="Arial,sans-serif" font-size="24" font-weight="600">All repository checks passing</text>
-  <text x="860" y="56" fill="#38d996" text-anchor="end" font-family="Arial,sans-serif" font-size="20" font-weight="600">32/32</text>
+  <text x="860" y="56" fill="#38d996" text-anchor="end" font-family="Arial,sans-serif" font-size="20" font-weight="600">52/52</text>
 </svg>
