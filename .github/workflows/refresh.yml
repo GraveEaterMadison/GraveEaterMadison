@@ -40,7 +40,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: ${{ github.repository_owner }}
           cards: overview,momentum,contributions,lifetime,composition,rhythm,cadence,repositories,portfolio,languages
-          output-dir: assets/profile
+          output-dir: assets/profile-green
           themes: light,dark
           palette: green
           commit: false
@@ -55,7 +55,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/profile
+          git add assets/profile-green
           if git diff --cached --quiet; then
             echo "No card changes to commit."
             exit 0
