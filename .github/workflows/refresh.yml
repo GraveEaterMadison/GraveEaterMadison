@@ -42,7 +42,7 @@ jobs:
           cards: overview,momentum,contributions,lifetime,composition,rhythm,cadence,repositories,portfolio,languages
           output-dir: assets/profile
           themes: light,dark
-          palette: purple
+          palette: green
           commit: false
 
       - name: Commit generated cards to latest main
