@@ -66,7 +66,6 @@ That usually turns into a script, a bot, a browser userscript, or a Linux utilit
 
 <div align="center">
 
-<sub>Generated SVGs from my public repositories and contribution history. GitHub Actions refreshes the cards.</sub>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/overview.dark.svg?v=green-20261218" />
