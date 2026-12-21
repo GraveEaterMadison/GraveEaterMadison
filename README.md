@@ -284,7 +284,7 @@ Small data-processing and visualization experiments around asteroid datasets.
 ## Recently updated public projects
 
 <!--RECENT:START-->
-- [atlas-network-observatory](https://github.com/GraveEaterMadison/atlas-network-observatory) — Open, evidence-first internet observatory combining public RIPE Atlas and RIPEstat data with reproducible measurements,  · Python · pushed 2026-12-20
+- [atlas-network-observatory](https://github.com/GraveEaterMadison/atlas-network-observatory) — Open, evidence-first internet observatory combining public RIPE Atlas and RIPEstat data with reproducible measurements,  · Python · pushed 2026-12-21
 - [mdblist-player-scrobbler](https://github.com/GraveEaterMadison/mdblist-player-scrobbler) — Linux MDBList media scrobbler for VLC and MPV with playback tracking and offline queue · Rust · pushed 2026-12-10
 - [Zero-Patches](https://github.com/GraveEaterMadison/Zero-Patches) — Third-party patches for Morphe, maintained by Zeroyogurt · Kotlin · pushed 2026-12-01
 - [enquiryloop-site](https://github.com/GraveEaterMadison/enquiryloop-site) — No description · HTML · pushed 2026-11-23
