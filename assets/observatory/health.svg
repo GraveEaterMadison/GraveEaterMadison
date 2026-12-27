@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96">
   <rect x="1" y="1" width="898" height="94" rx="12" fill="#111827" stroke="#30394b" stroke-width="2"/>
-  <circle cx="34" cy="48" r="7" fill="#38d996"/>
-  <text x="58" y="56" fill="#f3f4f6" font-family="Arial,sans-serif" font-size="24" font-weight="600">All repository checks passing</text>
-  <text x="860" y="56" fill="#38d996" text-anchor="end" font-family="Arial,sans-serif" font-size="20" font-weight="600">52/52</text>
+  <circle cx="34" cy="48" r="7" fill="#ff657a"/>
+  <text x="58" y="56" fill="#f3f4f6" font-family="Arial,sans-serif" font-size="24" font-weight="600">Repository checks need attention</text>
+  <text x="860" y="56" fill="#ff657a" text-anchor="end" font-family="Arial,sans-serif" font-size="20" font-weight="600">51/52</text>
 </svg>
