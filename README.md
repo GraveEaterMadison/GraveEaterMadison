@@ -284,11 +284,11 @@ Small data-processing and visualization experiments around asteroid datasets.
 ## Recently updated public projects
 
 <!--RECENT:START-->
-- [atlas-network-observatory](https://github.com/GraveEaterMadison/atlas-network-observatory) — Open, evidence-first internet observatory combining public RIPE Atlas and RIPEstat data with reproducible measurements,  · Python · pushed 2026-12-27
+- [Asteroid_graphs](https://github.com/GraveEaterMadison/Asteroid_graphs) — Asteroid Graphs is a Python project for visualizing and analyzing asteroid data. It includes scripts to generate graphs  · JavaScript · pushed 2026-12-28
+- [atlas-network-observatory](https://github.com/GraveEaterMadison/atlas-network-observatory) — Open, evidence-first internet observatory combining public RIPE Atlas and RIPEstat data with reproducible measurements,  · Python · pushed 2026-12-28
 - [mdblist-player-scrobbler](https://github.com/GraveEaterMadison/mdblist-player-scrobbler) — Linux MDBList media scrobbler for VLC and MPV with playback tracking and offline queue · Rust · pushed 2026-12-10
 - [Zero-Patches](https://github.com/GraveEaterMadison/Zero-Patches) — Third-party patches for Morphe, maintained by Zeroyogurt · Kotlin · pushed 2026-12-01
 - [enquiryloop-site](https://github.com/GraveEaterMadison/enquiryloop-site) — No description · HTML · pushed 2026-11-23
-- [LiChord](https://github.com/GraveEaterMadison/LiChord) — A feature-rich standalone music source addon for BitChord, supporting YouTube Music, YouTube and SoundCloud · Python · pushed 2026-11-07
 <!--RECENT:END-->
 
 ## Tools and languages
