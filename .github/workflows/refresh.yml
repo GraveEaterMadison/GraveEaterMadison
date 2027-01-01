@@ -35,7 +35,7 @@ jobs:
 
       - name: Render profile cards
         id: cards
-        uses: seijikohara/profile-cards-action@b1c522a0cd5e3093d01a94c8a6c551cb59aeb323 # v1.17.17
+        uses: seijikohara/profile-cards-action@975ce5c43836ec02c00848d7332ce39d8a2fc266 # v1.17.25
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: ${{ github.repository_owner }}
